@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#151917" />
+    <meta name="description" content="Owlin — русское Rust-сообщество с двумя серверами x2: турнирным и полуклассическим." />
+    <title>Owlin — Rust Community</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="site-shell">
+      <header class="topbar">
+        <a class="brand" href="#home" data-open-tab="home" aria-label="Owlin, на главную">
+          <svg class="brand-mark" viewBox="0 0 44 44" aria-hidden="true">
+            <path d="M7 10 17 5l5 9 5-9 10 5-4 21-11 8L11 31 7 10Z" fill="none" stroke="currentColor" stroke-width="1.8" />
+            <path d="M13 19c2.7-3.2 6-4.7 9-4.7s6.3 1.5 9 4.7l-3 8H16l-3-8Z" fill="currentColor" />
+            <circle cx="18.5" cy="21" r="1.8" fill="#151917" /><circle cx="25.5" cy="21" r="1.8" fill="#151917" />
+            <path d="m20 27 2-2 2 2-2 2-2-2Z" fill="#f16a43" />
+          </svg>
+          <span class="brand-type"><strong>OWLIN</strong><small>RUST COMMUNITY</small></span>
+        </a>
+
+        <nav class="main-nav" role="tablist" aria-label="Разделы сайта">
+          <button class="tab-link is-active" id="tab-home" role="tab" aria-selected="true" aria-controls="panel-home" data-tab="home">Главная</button>
+          <button class="tab-link" id="tab-servers" role="tab" aria-selected="false" aria-controls="panel-servers" data-tab="servers" tabindex="-1">Серверы</button>
+          <button class="tab-link" id="tab-partners" role="tab" aria-selected="false" aria-controls="panel-partners" data-tab="partners" tabindex="-1">Партнёры</button>
+          <button class="tab-link" id="tab-streamers" role="tab" aria-selected="false" aria-controls="panel-streamers" data-tab="streamers" tabindex="-1">Стримеры</button>
+          <button class="tab-link" id="tab-clans" role="tab" aria-selected="false" aria-controls="panel-clans" data-tab="clans" tabindex="-1">Кланы</button>
+        </nav>
+
+        <div class="topbar-tag"><span class="tag-dot"></span><span>RUST · RU</span></div>
+      </header>
+
+      <main id="main-content">
+        <section class="tab-panel" id="panel-home" role="tabpanel" aria-labelledby="tab-home" data-panel="home">
+          <div class="hero-grid">
+            <div class="hero-copy">
+              <p class="eyebrow"><span class="eyebrow-mark"></span> ДВА X2-СЕРВЕРА · ОДНО СООБЩЕСТВО</p>
+              <h1>Собирай<br /><em>стаю.</em><br />Держи свой мир.</h1>
+              <p class="hero-lede">Owlin — русское Rust-сообщество с двумя форматами игры. Турнирный сервер для больших пачек и полуклассика для тех, кому ближе компактная команда.</p>
+              <div class="hero-actions">
+                <button class="button button-primary" type="button" data-open-tab="servers"><span>Выбрать сервер</span><span class="button-mark">↗</span></button>
+                <span class="hero-note">Оба сервера работают на x2</span>
+              </div>
+              <div class="hero-footnote"><span class="footnote-line"></span><span>ТВОЯ ПАЧКА. ТВОЙ ТЕМП.</span></div>
+            </div>
+
+            <div class="hero-art" aria-label="Иллюстрация Owlin: ночная карта и силуэт совы" role="img">
+              <svg class="map-art" viewBox="0 0 600 520" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+                <defs>
+                  <linearGradient id="terrain" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#262c28" /><stop offset="1" stop-color="#131715" /></linearGradient>
+                  <radialGradient id="flare"><stop offset="0" stop-color="#f5a477" stop-opacity=".9" /><stop offset=".42" stop-color="#df6040" stop-opacity=".56" /><stop offset="1" stop-color="#df6040" stop-opacity="0" /></radialGradient>
+                  <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#eef0e2" stroke-opacity=".08" stroke-width="1" /></pattern>
+                  <clipPath id="art-clip"><rect x="0" y="0" width="600" height="520" rx="8" /></clipPath>
+                </defs>
+                <g clip-path="url(#art-clip)">
+                  <rect width="600" height="520" fill="url(#terrain)" />
+                  <rect width="600" height="520" fill="url(#grid)" />
+                  <circle cx="385" cy="205" r="200" fill="url(#flare)" />
+                  <g fill="none" stroke="#d9dfcf" stroke-opacity=".22" stroke-width="1.1">
+                    <path d="M-72 389C5 310 91 302 137 227c46-75 83-100 150-88 67 12 71 75 145 77 74 2 121-55 221-11" />
+                    <path d="M-66 414C12 334 97 328 152 251c55-77 82-91 135-82 53 9 74 76 147 82 73 6 128-55 223-9" />
+                    <path d="M-51 440C25 361 112 353 168 278c56-75 86-83 130-76 44 7 77 73 148 87 71 14 142-58 222-11" />
+                    <path d="M-34 468C36 394 129 380 186 306c57-74 89-77 124-71 35 6 79 73 148 94 69 21 153-55 219-13" />
+                    <path d="M-13 497C50 426 148 410 204 336c56-74 91-69 118-66 27 3 77 71 149 100 72 29 165-49 218-14" />
+                    <path d="M29 281C92 225 118 161 173 116c55-45 97-60 139-37 42 23 46 67 112 79 66 12 106-21 180-61" />
+                    <path d="M51 306C111 250 137 190 190 143c53-47 91-55 128-36 37 19 54 66 116 81 62 15 112-16 175-53" />
+                    <path d="M74 331C130 278 159 215 207 173c48-42 87-49 119-34 32 15 58 66 117 84 59 18 116-7 168-42" />
+                  </g>
+                  <path d="M-24 419 98 341l74 18 79-88 72 16 87-83 100 37 117-75v366H-24Z" fill="#101412" fill-opacity=".76" />
+                  <path d="M-24 419 98 341l74 18 79-88 72 16 87-83 100 37 117-75" fill="none" stroke="#d9dfcf" stroke-opacity=".38" stroke-width="1.5" />
+                  <g transform="translate(363 201)">
+                    <path d="M-68-34-95-83l54 28c13-5 27-8 41-8s28 3 41 8l54-28-27 49c17 19 27 44 27 70 0 49-42 80-95 80s-95-31-95-80c0-26 10-51 27-70Z" fill="#151917" stroke="#eeeade" stroke-opacity=".84" stroke-width="2" />
+                    <path d="M-54 17c15-22 33-34 54-34s39 12 54 34c-11 25-29 39-54 39s-43-14-54-39Z" fill="#d8dcce" />
+                    <circle cx="-28" cy="17" r="13" fill="#171b18" /><circle cx="28" cy="17" r="13" fill="#171b18" />
+                    <circle cx="-28" cy="17" r="3.5" fill="#d8f36a" /><circle cx="28" cy="17" r="3.5" fill="#d8f36a" />
+                    <path d="m-8 47 8-10 8 10-8 9-8-9Z" fill="#f16a43" />
+                    <path d="M-67 72c20 26 43 38 67 38s47-12 67-38" fill="none" stroke="#d7dbcf" stroke-opacity=".45" stroke-width="1.3" />
+                  </g>
+                  <g fill="#e2e5da" font-family="Arial, sans-serif" font-size="10" letter-spacing="2">
+                    <text x="26" y="35">OWLIN FIELD NOTES</text><text x="468" y="489">56° 01' N</text>
+                  </g>
+                  <g stroke="#e2e5da" stroke-opacity=".54" fill="none"><path d="M26 47h44M530 472v22m-11-11h22" /></g>
+                  <circle cx="70" cy="414" r="4" fill="#d8f36a" /><circle cx="70" cy="414" r="12" fill="none" stroke="#d8f36a" stroke-opacity=".5" />
+                </g>
+              </svg>
+              <div class="art-caption"><span>OWLIN / FIELD NOTE 01</span><span>СВОЯ ТЕРРИТОРИЯ</span></div>
+              <div class="art-stamp"><span class="stamp-ring">O</span><span>НЕ СЛУЧАЙНАЯ<br />ТОЧКА НА КАРТЕ</span></div>
+              <span class="art-index">01—02</span>
+            </div>
+          </div>
+
+          <div class="signal-bar" aria-label="Особенности серверов">
+            <div class="signal-intro"><span class="signal-pulse"></span><span>НА СЕРВЕРАХ OWLIN</span></div>
+            <div class="signal-item"><strong>x2</strong><span>множитель сервера</span></div>
+            <div class="signal-item"><strong>45<span class="signal-unit">с</span></strong><span>КД спальника</span></div>
+            <div class="signal-item"><strong>VIP</strong><span>вход без очереди</span></div>
+          </div>
+
+          <section class="home-servers section-block" aria-labelledby="home-servers-title">
+            <div class="section-heading">
+              <div><p class="eyebrow">ДВА ФОРМАТА ИГРЫ</p><h2 id="home-servers-title">С кем сегодня?</h2></div>
+              <button class="text-link" type="button" data-open-tab="servers">Все детали серверов <span>↗</span></button>
+            </div>
+            <div class="server-preview-grid">
+              <article class="server-preview server-preview-tourney">
+                <div class="preview-topline"><span>ТУРНИРНЫЙ</span><span class="preview-x2">X2</span></div>
+                <div class="preview-number">100</div>
+                <div class="preview-bottom"><span>игроков в пачке</span><span class="preview-arrow">↗</span></div>
+                <p>Для больших команд и общего дела.</p>
+              </article>
+              <article class="server-preview server-preview-classic">
+                <div class="preview-topline"><span>ПОЛУКЛАССИЧЕСКИЙ</span><span class="preview-x2">X2</span></div>
+                <div class="preview-number">20</div>
+                <div class="preview-bottom"><span>игроков в пачке</span><span class="preview-arrow">↗</span></div>
+                <p>Компактная пачка — больше личной игры.</p>
+              </article>
+            </div>
+          </section>
+
+          <section class="vip-strip" aria-labelledby="vip-title">
+            <div class="vip-icon" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M8 36 5 14l12 9 7-15 7 15 12-9-3 22H8Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M12 41h24" stroke="currentColor" stroke-width="2" /></svg></div>
+            <div class="vip-copy"><p class="eyebrow">ЕСЛИ ВАЖНО ЗАЙТИ СРАЗУ</p><h2 id="vip-title">VIP проходит очередь.</h2><p>На серверах есть VIP-доступ с приоритетным входом. Условия и ссылка на покупку появятся здесь после настройки.</p></div>
+            <button class="button button-quiet" type="button" data-open-tab="servers">О серверах <span class="button-mark">↗</span></button>
+          </section>
+
+          <section class="link-out section-block" aria-label="Другие разделы Owlin">
+            <button class="link-out-item" type="button" data-open-tab="partners"><span class="link-out-label">НАШИ ПАРТНЁРЫ</span><strong>Кого встречаем рядом</strong><span class="link-out-arrow">↗</span></button>
+            <button class="link-out-item" type="button" data-open-tab="streamers"><span class="link-out-label">СТРИМЕРЫ</span><strong>Кто уже в эфире</strong><span class="link-out-arrow">↗</span></button>
+            <button class="link-out-item" type="button" data-open-tab="clans"><span class="link-out-label">КЛАНЫ</span><strong>Таблица кланов</strong><span class="link-out-arrow">↗</span></button>
+          </section>
+        </section>
+
+        <section class="tab-panel" id="panel-servers" role="tabpanel" aria-labelledby="tab-servers" data-panel="servers" hidden>
+          <div class="page-intro">
+            <p class="eyebrow"><span class="eyebrow-mark"></span> ВЫБЕРИ СВОЙ ТЕМП</p>
+            <h1>Один мир.<br /><em>Два масштаба.</em></h1>
+            <p class="page-lede">Оба сервера Owlin — x2. Разница в том, сколько людей может играть одной пачкой.</p>
+          </div>
+          <div class="server-detail-grid">
+            <article class="server-detail detail-tourney">
+              <div class="detail-top"><span class="detail-type">01 / ТУРНИРНЫЙ</span><span class="detail-rate">X2</span></div>
+              <div class="detail-number-wrap"><span class="detail-number">100</span><span class="detail-unit">ИГРОКОВ<br />В ПАЧКЕ</span></div>
+              <div class="detail-rule"></div>
+              <h2>Большая команда.<br />Общий заход.</h2>
+              <p>Турнирный формат для тех, кто собирается большой пачкой и хочет играть вместе.</p>
+              <div class="connection-slot"><span class="slot-icon">⌁</span><span><small>АДРЕС СЕРВЕРА</small><strong>Добавим, когда будет IP</strong></span><span class="slot-status">СКОРО</span></div>
+            </article>
+            <article class="server-detail detail-classic">
+              <div class="detail-top"><span class="detail-type">02 / ПОЛУКЛАССИЧЕСКИЙ</span><span class="detail-rate">X2</span></div>
+              <div class="detail-number-wrap"><span class="detail-number">20</span><span class="detail-unit">ИГРОКОВ<br />В ПАЧКЕ</span></div>
+              <div class="detail-rule"></div>
+              <h2>Меньше людей.<br />Больше своего.</h2>
+              <p>Полуклассический формат с лимитом пачки до двадцати игроков.</p>
+              <div class="connection-slot"><span class="slot-icon">⌁</span><span><small>АДРЕС СЕРВЕРА</small><strong>Добавим, когда будет IP</strong></span><span class="slot-status">СКОРО</span></div>
+            </article>
+          </div>
+          <section class="server-perks" aria-labelledby="perks-title">
+            <div class="perks-heading"><p class="eyebrow">ДЕТАЛИ, КОТОРЫЕ ИМЕЮТ ЗНАЧЕНИЕ</p><h2 id="perks-title">Пара коротких правил.</h2></div>
+            <div class="perk-row"><span class="perk-index">A</span><div><h3>VIP · проход без очереди</h3><p>VIP даёт преимущество при входе на сервер без ожидания в очереди. Цена и способ покупки пока не указаны.</p></div><span class="perk-value">ПРИОРИТЕТНЫЙ ВХОД</span></div>
+            <div class="perk-row"><span class="perk-index">B</span><div><h3>Спальник · 45 секунд</h3><p>Кулдаун на возрождение у спальника уменьшен до 45 секунд.</p></div><span class="perk-value">КД 00:45</span></div>
+          </section>
+          <div class="data-note"><span class="note-mark">i</span><p>IP-адреса серверов и ссылка на оформление VIP не присланы. Я оставил под них готовые места, чтобы можно было добавить актуальные ссылки.</p></div>
+        </section>
+
+        <section class="tab-panel" id="panel-partners" role="tabpanel" aria-labelledby="tab-partners" data-panel="partners" hidden>
+          <div class="page-intro page-intro-compact">
+            <p class="eyebrow"><span class="eyebrow-mark"></span> OWLIN × ДРУГИЕ</p>
+            <h1>Сильнее, <em>когда вместе.</em></h1>
+            <p class="page-lede">Партнёрские проекты и полезные соседства сообщества.</p>
+          </div>
+          <div class="empty-board partners-board">
+            <div class="board-art" aria-hidden="true"><span class="board-circle"></span><span class="board-cross">+</span><span class="board-word">OWLIN<br />NETWORK</span><span class="board-line board-line-one"></span><span class="board-line board-line-two"></span></div>
+            <div class="empty-copy"><p class="eyebrow">РАЗДЕЛ ПОДГОТОВЛЕН</p><h2>Партнёров пока<br />не добавили.</h2><p>Пришли названия и ссылки на проекты — карточки появятся здесь без выдуманных рекомендаций.</p></div>
+            <div class="empty-foot"><span>ПРОЕКТ</span><span>КОРОТКОЕ ОПИСАНИЕ</span><span>ССЫЛКА</span><span class="empty-foot-end">—</span></div>
+          </div>
+          <div class="bottom-aside"><span class="aside-mark">O</span><p>Открытые места для тех, с кем приятно делать общее дело.</p></div>
+        </section>
+
+        <section class="tab-panel" id="panel-streamers" role="tabpanel" aria-labelledby="tab-streamers" data-panel="streamers" hidden>
+          <div class="page-intro page-intro-compact">
+            <p class="eyebrow"><span class="eyebrow-mark"></span> LIVE FROM OWLIN</p>
+            <h1>Голоса <em>из игры.</em></h1>
+            <p class="page-lede">Здесь будут каналы игроков и авторов, которые снимают жизнь на серверах Owlin.</p>
+          </div>
+          <div class="stream-empty">
+            <div class="stream-screen"><div class="screen-top"><span class="screen-logo">O / LIVE</span><span class="screen-led"></span></div><div class="screen-center"><span class="play-mark">▶</span><span>ПОКА БЕЗ ЭФИРА</span></div><div class="screen-bottom"><span>OWLIN TRANSMISSION</span><span>--:--:--</span></div></div>
+            <div class="stream-copy"><p class="eyebrow">СТРИМЕРЫ СООБЩЕСТВА</p><h2>Пока тихо.<br /><em>Но ненадолго.</em></h2><p>Пришли ник, платформу и ссылку на канал — добавлю аккуратную карточку. Здесь появится ссылка на эфир или записи.</p><div class="stream-tags"><span>НИКНЕЙМ</span><span>ПЛАТФОРМА</span><span>ССЫЛКА</span></div></div>
+          </div>
+          <p class="quiet-note">Только реальные каналы и ссылки. Без придуманных авторов и пустых кнопок.</p>
+        </section>
+
+        <section class="tab-panel" id="panel-clans" role="tabpanel" aria-labelledby="tab-clans" data-panel="clans" hidden>
+          <div class="page-intro page-intro-compact">
+            <p class="eyebrow"><span class="eyebrow-mark"></span> CLAN REGISTER / OWLIN</p>
+            <h1>Кто держит <em>карту?</em></h1>
+            <p class="page-lede">Отдельный раздел для статистики кланов на серверах сообщества.</p>
+          </div>
+          <div class="clan-dashboard">
+            <div class="dashboard-top"><div><span class="dashboard-label">ТАБЛИЦА КЛАНОВ</span><h2>Текущий расклад</h2></div><span class="data-state"><i></i> ДАННЫЕ НЕ ПОДКЛЮЧЕНЫ</span></div>
+            <div class="table-wrap"><table><thead><tr><th scope="col">МЕСТО</th><th scope="col">КЛАН</th><th scope="col">ОЧКИ</th><th scope="col">СОСТАВ</th></tr></thead><tbody><tr><td colspan="4"><div class="table-empty"><span class="table-empty-icon">—</span><strong>Таблица пока пуста</strong><span>Добавим статистику, когда будут данные о кланах.</span></div></td></tr></tbody></table></div>
+            <div class="dashboard-bottom"><span>ПОСЛЕДНЕЕ ОБНОВЛЕНИЕ <strong>—</strong></span><span>Источник статистики ещё не задан</span></div>
+          </div>
+          <div class="clan-explainer"><div class="explainer-number">01</div><div><p class="eyebrow">ЧТО НУЖНО ДЛЯ СТАРТА</p><h2>Список кланов или источник данных.</h2><p>Сейчас раздел показывает каркас таблицы. Он не подключён к игровому API и не выдаёт примерные цифры за реальные.</p></div><button class="button button-quiet" type="button" data-open-tab="servers">Серверы Owlin <span class="button-mark">↗</span></button></div>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <a class="footer-brand" href="#home" data-open-tab="home"><span class="footer-mark">O</span><span>OWLIN <small>RUST COMMUNITY</small></span></a>
+        <span class="footer-motto">СВОЯ СТАЯ · СВОЯ КАРТА</span>
+        <span class="footer-copy">© OWLIN</span>
+      </footer>
+    </div>
+    <script src="./app.js" defer></script>
+  </body>
+</html>
